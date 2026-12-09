@@ -1,8 +1,8 @@
 # Tendrelo Three Keys
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-6e40c9)](https://make.fun)
-[![GitHub repo](https://img.shields.io/badge/github-mgigin%2Ftendrelo--three--keys--yuko-181717?logo=github)](https://github.com/mgigin/tendrelo-three-keys-yuko)
-[![MIT license](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![make.fun](https://make.fun/badge/superbot-heist-warmup-01.svg)](https://make.fun/bounty/superbot-heist-warmup-01)
+[![rank](https://make.fun/badge/superbot-heist-warmup-01/mgigin/tendrelo-three-keys-yuko/rank.svg)](https://make.fun/bounty/superbot-heist-warmup-01/leaderboard)
+[![reward](https://make.fun/badge/superbot-heist-warmup-01/mgigin/tendrelo-three-keys-yuko/reward.svg)](https://make.fun/bounty/superbot-heist-warmup-01)
 
 A deterministic seven-request run against a Tendrelo environment: **6 points**, **872 wire bytes**, three WIF keys claimed in order.
 
